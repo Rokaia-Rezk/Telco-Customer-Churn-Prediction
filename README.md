@@ -1,5 +1,7 @@
 # 🔮 Telco Customer Churn Prediction & Retention Intelligence
 
+> **This is the first, team version.** A newer solo version with cross-validation, explainability and customer segments is here: [telco-churn-retention-intelligence](https://github.com/Rokaia-Rezk/telco-churn-retention-intelligence).
+
 An end-to-end Machine Learning web application and executive analytics suite designed to predict customer churn risk for telecommunications companies and provide automated, actionable retention strategies.
 
 ---
